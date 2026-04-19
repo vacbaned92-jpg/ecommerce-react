@@ -2,9 +2,12 @@ import Header from '../components/Header';
 import Footer from '../components/Footer';
 import Sidebar from '../components/Sidebar';
 import ProductCard from '../components/ProductCard';
+import productsData from '../data/products/products';
 import styles from './Home.module.css';
 
 function Home() {
+  const tvProducts = productsData.filter(product => product.category === 'tv');
+
   return (
     <div className={styles.container}>
       <Header />
@@ -12,7 +15,7 @@ function Home() {
         <Sidebar />
         <main className={styles.content}>
           <div className={styles.toolbar}>
-            <span>8 products</span>
+            <span>{tvProducts.length} products</span>
             <select defaultValue="">
               <option value="" disabled></option>
               <option>Price: High to Low</option>
@@ -20,8 +23,9 @@ function Home() {
             </select>
           </div>
           <div className={styles.productGrid}>
-            {/* Пока заглушка */}
-            <ProductCard />
+            {tvProducts.map(product => (
+              <ProductCard key={product.id} product={product} />
+            ))}
           </div>
         </main>
       </div>
