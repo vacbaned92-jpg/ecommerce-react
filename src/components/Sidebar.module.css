@@ -1,0 +1,62 @@
+.sidebar {
+  width: 260px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-right: 1px solid #e2e8f0;
+}
+
+.filterGroup {
+  margin-bottom: 20px;
+}
+
+.filterGroup label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.filterGroup select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+}
+
+.priceInputs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.priceInputs input {
+  width: 80px;
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+}
+
+.applyButton {
+  width: 100%;
+  padding: 10px;
+  background-color: #000000;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.specialDeal {
+  background-image: linear-gradient(to right, #D4193E,#EEA2B1);
+  padding: 16px;
+  border-radius: 8px;
+  color: white;
+  text-align: left;
+}
+
+.timer {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  margin-top: 8px;
+}
