@@ -1,17 +1,19 @@
 .footer {
   background-color: #ffffff;
-  color: #cbd5e1;
+  border-top: 1px solid #cbd5e1;
   padding: 40px 32px 20px;
-  border: 1px solid #cbd5e1;
   margin-top: auto;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .footerContent {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 32px;
-  max-width: 1200px;
+  gap: 48px;
+  max-width: 1400px;
   margin: 0 auto;
+  padding: 0 16px;
 }
 
 .column h4 {
@@ -22,6 +24,7 @@
 .column ul {
   list-style: none;
   padding: 0;
+  margin: 0;
 }
 
 .column li {
@@ -30,32 +33,45 @@
 
 .column a {
   color: #7e7e7e;
+  text-decoration: none;
 }
 
 .column a:hover {
-  color: #7e7e7e;
+  color: #333;
 }
 
 .newsletter {
   display: flex;
   gap: 8px;
+  align-items: stretch;
 }
 
 .newsletter input {
   flex: 1;
-  padding: 8px;
+  padding: 8px 12px;
   border: 1px solid #cbd5e1;
   border-radius: 10px;
   background-color: #f3f3f5;
+  height: 40px;
+  box-sizing: border-box;
 }
 
 .newsletter button {
-  padding: 8px 16px;
+  padding: 0 16px;
   background-color: #000000;
   color: white;
   border: none;
   border-radius: 10px;
   font-weight: 500;
+  height: 40px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.newsletterNote {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #7e7e7e;
 }
 
 .copyright {

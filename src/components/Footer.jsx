@@ -8,7 +8,7 @@ function Footer() {
           <h4>About</h4>
           <ul>
             <li><a href="#">About Us</a></li>
-            <li><a href="#">Carears</a></li>
+            <li><a href="#">Careers</a></li>
             <li><a href="#">Press</a></li>
           </ul>
         </div>
@@ -30,11 +30,9 @@ function Footer() {
         </div>
         <div className={styles.column}>
           <h4>Newsletter</h4>
+          <p className={styles.newsletterNote}>Subscribe for exclusive deals</p>
           <div className={styles.newsletter}>
-            <ul>
-                <li><a>Subscribe for exclusive deals</a></li>
-                <li><input type="email" placeholder="Email" /></li>
-            </ul>
+            <input type="email" placeholder="Email" />
             <button>Subscribe</button>
           </div>
         </div>

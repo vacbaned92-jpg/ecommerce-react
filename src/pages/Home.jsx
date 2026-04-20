@@ -15,12 +15,15 @@ function Home() {
         <Sidebar />
         <main className={styles.content}>
           <div className={styles.toolbar}>
-            <span>{tvProducts.length} products</span>
-            <select defaultValue="">
-              <option value="" disabled></option>
-              <option>Price: High to Low</option>
-              <option>Price: Low to High</option>
-            </select>
+            <span className={styles.productCount}>{tvProducts.length} products</span>
+            <div className={styles.sortWrapper}>
+              <label htmlFor="sort">Sort by:</label>
+              <select id="sort" defaultValue="" className={styles.sortSelect}>
+                <option value="" disabled></option>
+                <option>Price: High to Low</option>
+                <option>Price: Low to High</option>
+              </select>
+            </div>
           </div>
           <div className={styles.productGrid}>
             {tvProducts.map(product => (

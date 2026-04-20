@@ -1,8 +1,23 @@
 .sidebar {
-  width: 260px;
+  width: 280px;
+  padding: 0 0 20px 0;
+  margin-right: 20px;
+  box-sizing: border-box;
+}
+
+.filtersBox {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
   padding: 20px;
   background-color: #ffffff;
-  border-right: 1px solid #e2e8f0;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.filtersBox h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
 }
 
 .filterGroup {
@@ -13,13 +28,16 @@
   display: block;
   margin-bottom: 8px;
   font-weight: 500;
+  font-size: 0.9rem;
 }
 
-.filterGroup select {
+.select {
   width: 100%;
-  padding: 8px;
+  padding: 10px;
   border: 1px solid #cbd5e1;
   border-radius: 10px;
+  background-color: white;
+  font-size: 0.9rem;
 }
 
 .priceInputs {
@@ -30,33 +48,72 @@
 
 .priceInputs input {
   width: 80px;
-  padding: 8px;
+  padding: 10px;
   border: 1px solid #cbd5e1;
   border-radius: 10px;
+  font-size: 0.9rem;
+}
+
+.separator {
+  color: #64748b;
 }
 
 .applyButton {
   width: 100%;
-  padding: 10px;
+  padding: 12px;
   background-color: #000000;
   color: white;
   border: none;
   border-radius: 10px;
   font-weight: 500;
-  margin-bottom: 24px;
+  cursor: pointer;
+}
+
+.applyButton:hover {
+  background-color: #1f2937;
 }
 
 .specialDeal {
-  background-image: linear-gradient(to right, #D4193E,#EEA2B1);
-  padding: 16px;
-  border-radius: 8px;
+  position: relative;
+  background-image: linear-gradient(to right, #D4193E, #EEA2B1);
+  padding: 20px;
+  border-radius: 12px;
   color: white;
-  text-align: left;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.closeButton {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 4px;
+  opacity: 0.8;
+}
+
+.closeButton:hover {
+  opacity: 1;
+}
+
+.specialDeal h4 {
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+}
+
+.dealText {
+  font-size: 0.85rem;
+  margin: 8px 0;
+  line-height: 1.4;
 }
 
 .timer {
   font-size: 1rem;
   font-weight: bold;
-  color: white;
   margin-top: 8px;
+  letter-spacing: 1px;
 }
